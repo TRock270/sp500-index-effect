@@ -6,7 +6,7 @@ When a company is added to the S&P 500, every index fund that tracks it has to b
 
 The short answer: the jump is still there, but it has moved. Since 2022 it happens overnight after S&P's press release, before anyone can trade on it. On the effective date, when the funds actually buy, there is nothing left.
 
-Dashboard: `streamlit run dashboard/app.py` (see [Run it yourself](#run-it-yourself)).
+Live dashboard: https://sp500-index-effect.streamlit.app
 
 ![Mean cumulative abnormal return around day 0](outputs/fig_mean_car_by_era.png)
 
