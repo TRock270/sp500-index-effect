@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+.env
+
+# WRDS inputs (CRSP, Capital IQ Key Dev): licensed, never commit. See the README, Run it yourself.
+data/raw/wrds/
+
+# Pipeline files that carry licensed CRSP or Capital IQ fields (daily returns, market values,
+# spreads, permnos, gvkeys, Key Dev headlines). run_all.py rebuilds them; step 09 writes the
+# shareable copies to results/.
+data/clean/stock_returns.parquet
+data/clean/event_panel.csv
+data/clean/events.csv
+data/clean/history_additions.csv
+outputs/car_windows.csv
+outputs/magnitudes.csv
+outputs/history_dates.csv
+outputs/history_dropped.csv
+outputs/history_predecessors.csv
+outputs/yfinance_fallback.csv

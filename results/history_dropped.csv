@@ -1,0 +1,135 @@
+ticker,company,era,keydev_date,keydev_dates,effective_date,rebalance_day,first_crsp_day,trading_days_to_first_crsp,trading_days_to_peak,date_check
+T,A T & T CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,0.0,Key Dev backfill
+UIS,UNISYS CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-13.0,Key Dev backfill
+CMVT,COMVERSE TECHNOLOGY INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-1.0,Key Dev backfill
+MXIM,MAXIM INTEGRATED PRODUCTS INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,11.0,Key Dev backfill
+NAV,NAVISTAR INTERNATIONAL CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,11.0,Key Dev backfill
+PGL,PEOPLES ENERGY CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,1.0,Key Dev backfill
+CIN,CINERGY CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,12.0,Key Dev backfill
+HLT,HILTON HOTELS CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,0.0,Key Dev backfill
+GP,GEORGIA PACIFIC CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-9.0,Key Dev backfill
+TXU,T X U CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,2.0,Key Dev backfill
+KMG,KERR MCGEE CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,15.0,Key Dev backfill
+ABI,APPLERA CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-2.0,Key Dev backfill
+JP,JEFFERSON PILOT CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,6.0,Key Dev backfill
+KRI,KNIGHT RIDDER INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-1.0,Key Dev backfill
+DDS,DILLARDS INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-7.0,Key Dev backfill
+ABS,ALBERTSONS INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-5.0,Key Dev backfill
+ADCT,A D C TELECOMMUNICATIONS INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-4.0,Key Dev backfill
+FNM,FEDERAL NATIONAL MORTGAGE ASSN,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-8.0,Key Dev backfill
+KMI,KINDER MORGAN INC KANSAS,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-10.0,Key Dev backfill
+LPX,LOUISIANA PACIFIC CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,12.0,Key Dev backfill
+NFB,NORTH FORK BANCORPORATION NY INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-3.0,Key Dev backfill
+MEL,MELLON FINANCIAL CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-9.0,Key Dev backfill
+TIN,TEMPLE INLAND INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,4.0,Key Dev backfill
+BSC,BEAR STEARNS COMPANIES INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,14.0,Key Dev backfill
+SBL,SYMBOL TECHNOLOGIES INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-6.0,Key Dev backfill
+BR,BURLINGTON RESOURCES INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,0.0,Key Dev backfill
+SLR,SOLECTRON CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,2.0,Key Dev backfill
+PMTC,PARAMETRIC TECHNOLOGY CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-8.0,Key Dev backfill
+HCA,H C A INC NEW,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-12.0,Key Dev backfill
+HCR,MANOR CARE INC NEW,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,4.0,Key Dev backfill
+FDC,FIRST DATA CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-2.0,Key Dev backfill
+SANM,SANMINA SCI CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-1.0,Key Dev backfill
+GTW,GATEWAY INC,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-1.0,Key Dev backfill
+NCR,N C R CORP NEW,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,4.0,Key Dev backfill
+AMCC,APPLIED MICRO CIRCUITS CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-01-03,-1273,-12.0,Key Dev backfill
+VC,VISTEON CORP,2001-2007,2005-01-29,2005-01-29,2005-01-31,2005-01-28,2000-06-29,-1150,0.0,Key Dev backfill
+FSL,FREESCALE SEMICONDUCTOR INC,2001-2007,2004-12-02,"2004-12-02, 2004-12-03",2004-12-02,2004-12-01,2004-12-03,2,,duplicate Key Dev row
+ASN,ARCHSTONE SMITH TRUST,2001-2007,2004-12-17,"2004-12-17, 2004-12-20",2004-12-17,2004-12-16,2000-01-03,-1244,0.0,duplicate Key Dev row
+POM,PEPCO HOLDINGS INC,2001-2007,2007-11-02,"2007-11-02, 2007-11-09",2007-11-02,2007-11-01,2000-01-03,-1968,4.0,duplicate Key Dev row
+FLS,FLOWSERVE CORP,2008-2014,2008-10-01,"2008-10-01, 2008-10-02",2008-10-01,2008-09-30,2000-01-03,-2197,0.0,duplicate Key Dev row
+MRNA,MODERNA INC,2015-2021,2021-07-20,"2021-07-20, 2021-07-22",2021-07-21,2021-07-20,2018-12-07,-657,0.0,duplicate Key Dev row
+MCIT,WORLDCOM INC GA NEW,2001-2007,2001-06-08,2001-06-08,2001-06-08,2001-06-07,2001-06-08,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+COL,ROCKWELL COLLINS INC,2001-2007,2001-07-02,2001-07-02,2001-07-02,2001-06-29,2001-07-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+AWE,A T & T WIRELESS SVCS INC,2001-2007,2001-07-09,2001-07-09,2001-07-09,2001-07-06,2001-07-09,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ZMH,ZIMMER HOLDINGS INC,2001-2007,2001-08-07,2001-08-07,2001-08-07,2001-08-06,2001-08-07,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+TAP,TRAVELERS PPTY CASUALTY CORP NEW,2001-2007,2002-08-21,2002-08-21,2002-08-21,2002-08-20,2002-08-21,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+MHS,MEDCO HEALTH SOLUTIONS INC,2001-2007,2003-08-20,2003-08-20,2003-08-20,2003-08-19,2003-08-20,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+HSP,HOSPIRA INC,2001-2007,2004-05-03,2004-05-03,2004-05-03,2004-04-30,2004-05-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+FSL,FREESCALE SEMICONDUCTOR INC,2001-2007,2004-12-03,"2004-12-02, 2004-12-03",2004-12-03,2004-12-02,2004-12-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+AMP,AMERIPRISE FINANCIAL INC,2001-2007,2005-10-03,2005-10-03,2005-10-03,2005-09-30,2005-10-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+VIA,VIACOM INC NEW,2001-2007,2006-01-03,2006-01-03,2006-01-03,2005-12-30,2006-01-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+EQ,EMBARQ CORP,2001-2007,2006-05-11,2006-05-11,2006-05-11,2006-05-10,2006-05-18,6,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+WIN,WINDSTREAM CORP,2001-2007,2006-07-18,2006-07-18,2006-07-18,2006-07-17,2006-07-18,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+H,REALOGY CORP,2001-2007,2006-07-25,2006-07-25,2006-07-25,2006-07-24,2006-08-01,6,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+WYN,WYNDHAM WORLDWIDE CORP,2001-2007,2006-08-01,2006-08-01,2006-08-01,2006-07-31,2006-08-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+WU,WESTERN UNION CO,2001-2007,2006-09-27,2006-09-27,2006-09-27,2006-09-26,2006-10-02,4,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+SE,SPECTRA ENERGY CORP,2001-2007,2007-01-03,2007-01-03,2007-01-03,2006-12-29,2007-01-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+COV,COVIDIEN LTD,2001-2007,2007-06-22,2007-06-22,2007-06-22,2007-06-21,2007-07-02,7,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+DFS,DISCOVER FINANCIAL SERVICES,2001-2007,2007-06-23,2007-06-23,2007-07-02,2007-06-29,2007-07-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+TEL,TYCO ELECTRONICS LTD,2001-2007,2007-06-23,2007-06-23,2007-06-25,2007-06-22,2007-07-02,6,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+TDC,TERADATA CORP DE,2001-2007,2007-09-25,2007-09-25,2007-10-01,2007-09-28,2007-10-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+PM,PHILIP MORRIS INTERNATIONAL INC,2008-2014,2008-03-31,2008-03-31,2008-03-31,2008-03-28,2008-03-31,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+SNI,SCRIPPS NETWORKS INTERACTIVE INC,2008-2014,2008-07-01,2008-07-01,2008-07-01,2008-06-30,2008-07-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CFN,CAREFUSION CORP,2008-2014,2009-09-01,2009-09-01,2009-09-01,2009-08-31,2009-09-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+QEP,Q E P RESOURCES INC,2008-2014,2010-07-01,2010-07-01,2010-07-01,2010-06-30,2010-07-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+MMI,MOTOROLA MOBILITY HOLDINGS INC,2008-2014,2011-01-04,2011-01-04,2011-01-04,2011-01-03,2011-01-04,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+MPC,MARATHON PETROLEUM CORP,2008-2014,2011-07-01,2011-07-01,2011-07-01,2011-06-30,2011-07-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+XYL,XYLEM INC,2008-2014,2011-11-01,2011-11-01,2011-11-01,2011-10-31,2011-11-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+TRIP,TRIPADVISOR INC,2008-2014,2011-12-21,2011-12-21,2011-12-21,2011-12-20,2011-12-21,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+WPX,W P X ENERGY INC,2008-2014,2011-12-31,2011-12-31,2012-01-03,2011-12-30,2012-01-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+PSX,PHILLIPS 66,2008-2014,2012-05-01,2012-05-01,2012-05-01,2012-04-30,2012-05-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ADT,A D T CORP,2008-2014,2012-09-30,2012-09-30,2012-10-01,2012-09-28,2012-10-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+PNR,PENTAIR LTD,2008-2014,2012-10-01,2012-10-01,2012-10-01,2012-09-28,2012-10-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+KRFT,KRAFT FOODS GROUP INC,2008-2014,2012-10-02,2012-10-02,2012-10-02,2012-10-01,2012-10-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ABBV,ABBVIE INC,2008-2014,2013-01-01,2013-01-01,2013-01-02,2012-12-31,2013-01-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+NWSA,NEWS CORP NEW,2008-2014,2013-07-01,2013-07-01,2013-07-01,2013-06-28,2013-07-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ALLE,ALLEGION PLC,2008-2014,2013-11-30,2013-11-30,2013-12-02,2013-11-29,2013-12-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+BXLT,BAXALTA INC,2015-2021,2015-07-01,2015-07-01,2015-07-01,2015-06-30,2015-07-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CPGX,COLUMBIA PIPELINE GROUP INC,2015-2021,2015-07-02,2015-07-02,2015-07-02,2015-07-01,2015-07-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+KHC,KRAFT HEINZ CO,2015-2021,2015-07-06,2015-07-06,2015-07-06,2015-07-02,2015-07-06,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+PYPL,PAYPAL HOLDINGS INC,2015-2021,2015-07-18,2015-07-18,2015-07-20,2015-07-17,2015-07-20,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+HPE,HEWLETT PACKARD ENTERPRISE CO,2015-2021,2015-10-31,2015-10-31,2015-11-02,2015-10-30,2015-11-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+FCPT,FOUR CORNERS PROPERTY TRUST INC,2015-2021,2015-11-10,2015-11-10,2015-11-10,2015-11-09,2015-11-10,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+NGVT,INGEVITY CORP,2015-2021,2016-05-14,2016-05-14,2016-05-16,2016-05-13,2016-05-16,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+FTV,FORTIVE CORP,2015-2021,2016-07-05,2016-07-05,2016-07-05,2016-07-01,2016-07-05,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+DVMT,DELL TECHNOLOGIES INC,2015-2021,2016-09-07,2016-09-07,2016-09-07,2016-09-06,2016-09-07,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ASIX,ADVANSIX INC,2015-2021,2016-10-03,2016-10-03,2016-10-03,2016-09-30,2016-10-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+VSM,VERSUM MATERIALS INC,2015-2021,2016-10-03,2016-10-03,2016-10-03,2016-09-30,2016-10-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ADNT,ADIENT PLC,2015-2021,2016-10-31,2016-10-31,2016-10-31,2016-10-28,2016-10-31,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+YUMC,YUM CHINA HOLDINGS INC,2015-2021,2016-11-01,2016-11-01,2016-11-01,2016-10-31,2016-11-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+QCP,QUALITY CARE PROPERTIES INC,2015-2021,2016-11-01,2016-11-01,2016-11-01,2016-10-31,2016-11-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+AA,ALCOA CORP,2015-2021,2016-11-01,2016-11-01,2016-11-01,2016-10-31,2016-11-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+LW,LAMB WESTON HOLDINGS INC,2015-2021,2016-11-10,2016-11-10,2016-11-10,2016-11-09,2016-11-10,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CNDT,CONDUENT INC,2015-2021,2017-01-03,2017-01-03,2017-01-03,2016-12-30,2017-01-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+FTI,TECHNIPFMC PLC,2015-2021,2017-01-17,2017-01-17,2017-01-17,2017-01-13,2017-01-17,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+VREX,VAREX IMAGING CORP,2015-2021,2017-01-30,2017-01-30,2017-01-30,2017-01-27,2017-01-30,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+BIVV,BIOVERATIV INC,2015-2021,2017-02-02,2017-02-02,2017-02-02,2017-02-01,2017-02-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CARS,CARS COM INC,2015-2021,2017-06-01,2017-06-01,2017-06-01,2017-05-31,2017-06-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+JBGS,J B G SMITH PROPERTIES,2015-2021,2017-07-18,2017-07-18,2017-07-18,2017-07-17,2017-07-18,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+DLPH,DELPHI TECHNOLOGIES PLC,2015-2021,2017-12-05,2017-12-05,2017-12-05,2017-12-04,2017-12-05,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+NVT,NVENT ELECTRIC PLC,2015-2021,2018-05-01,2018-05-01,2018-05-01,2018-04-30,2018-05-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+APY,APERGY CORP,2015-2021,2018-05-09,2018-05-09,2018-05-09,2018-05-08,2018-05-09,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+PRSP,PERSPECTA INC,2015-2021,2018-06-01,2018-06-01,2018-06-01,2018-05-31,2018-06-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+GTX,GARRETT MOTION INC,2015-2021,2018-10-01,2018-10-01,2018-10-01,2018-09-28,2018-10-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+REZI,RESIDEO TECHNOLOGIES INC,2015-2021,2018-10-29,2018-10-29,2018-10-29,2018-10-26,2018-10-29,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CVET,COVETRUS INC,2015-2021,2019-02-08,2019-02-08,2019-02-08,2019-02-07,2019-02-08,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+FOXA,FOX CORP,2015-2021,2019-03-19,2019-03-19,2019-03-19,2019-03-18,2019-03-19,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+DOW,DOW INC,2015-2021,2019-04-02,2019-04-02,2019-04-02,2019-04-01,2019-04-02,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+KTB,KONTOOR BRANDS INC,2015-2021,2019-05-23,2019-05-23,2019-05-23,2019-05-22,2019-05-23,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CTVA,CORTEVA INC,2015-2021,2019-06-03,2019-06-03,2019-06-03,2019-05-31,2019-06-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ARNC,ARCONIC CORP,2015-2021,2020-04-01,2020-04-01,2020-04-01,2020-03-31,2020-04-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+CARR,CARRIER GLOBAL CORP,2015-2021,2020-04-03,2020-04-03,2020-04-03,2020-04-02,2020-04-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+OTIS,OTIS WORLDWIDE CORP,2015-2021,2020-04-03,2020-04-03,2020-04-03,2020-04-02,2020-04-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+VNT,VONTIER CORP,2015-2021,2020-10-09,2020-10-09,2020-10-09,2020-10-08,2020-10-09,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+OGN,ORGANON & CO,2015-2021,2021-06-03,2021-06-03,2021-06-03,2021-06-02,2021-06-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+VSCO,VICTORIAS SECRET & CO,2015-2021,2021-08-03,2021-08-03,2021-08-03,2021-08-02,2021-08-03,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+SLVM,SYLVAMO CORP,2015-2021,2021-10-01,2021-10-01,2021-10-01,2021-09-30,2021-10-01,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+ONL,ORION OFFICE REIT INC,2015-2021,2021-11-15,2021-11-15,2021-11-15,2021-11-12,2021-11-15,1,,new listing: first CRSP day after the rebalance day (spin-off or merger)
+FON,SPRINT CORP,2001-2007,2004-04-23,2004-04-23,2004-04-23,2004-04-22,2000-01-03,-1079,6.0,not a new member: Key Dev drops the same permno within 10 trading days
+CCE,COCA COLA ENTERPRISES INC,2008-2014,2010-10-04,2010-10-04,2010-10-04,2010-10-01,2000-01-03,-2702,-1.0,not a new member: Key Dev drops the same permno within 10 trading days
+IILG,INTERVAL LEISURE GROUP INC,2015-2021,2016-05-13,2016-05-13,2016-05-13,2016-05-12,2008-08-21,-1944,0.0,not a new member: Key Dev drops the same permno within 10 trading days
+BMS,BEMIS CO INC,2015-2021,2019-06-07,2019-06-07,2019-06-07,2019-06-06,2000-01-03,-4885,,not a new member: Key Dev drops the same permno within 10 trading days
+DTM,D T MIDSTREAM INC,2015-2021,2021-07-02,2021-07-02,2021-07-02,2021-07-01,2021-07-01,0,,not a new member: Key Dev drops the same permno within 10 trading days
+KD,KYNDRYL HOLDINGS INC,2015-2021,2021-11-05,2021-11-05,2021-11-05,2021-11-04,2021-11-04,0,,not a new member: Key Dev drops the same permno within 10 trading days
+RF,REGIONS FINANCIAL CORP,2001-2007,2004-07-01,2004-07-01,2004-07-01,2004-06-30,2000-01-03,-1126,0.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+SNI,SCRIPPS NETWORKS INTERACTIVE INC,2008-2014,2008-09-04,2008-09-04,2008-09-04,2008-09-03,2008-07-01,-44,10.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+GOOG,GOOGLE INC,2008-2014,2014-04-03,2014-04-03,2014-04-03,2014-04-02,2004-08-19,-2421,10.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+DISCA,DISCOVERY COMMUNICATIONS INC,2008-2014,2014-08-07,2014-08-07,2014-08-07,2014-08-06,2005-07-21,-2276,0.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+FOXA,TWENTY FIRST CENTURY FOX INC,2015-2021,2015-09-20,2015-09-20,2015-09-21,2015-09-18,2004-11-12,-2730,-1.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+NWSA,NEWS CORP NEW,2015-2021,2015-09-21,2015-09-21,2015-09-21,2015-09-18,2013-07-01,-559,-1.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+UA,UNDER ARMOUR INC,2015-2021,2016-04-08,2016-04-08,2016-04-08,2016-04-07,2005-11-18,-2611,1.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+AA,ALCOA INC,2015-2021,2016-11-01,2016-11-01,2016-11-01,2016-10-31,2000-01-03,-4233,-15.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+ARNC,ARCONIC CORP,2015-2021,2020-06-30,2020-06-30,2020-06-30,2020-06-29,2020-04-01,-61,-2.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
+AIV,APARTMENT INVESTMENT & MGMT CO,2015-2021,2020-12-16,2020-12-16,2020-12-16,2020-12-15,2000-01-03,-5271,-1.0,"not a new member: already in the index (earlier Key Dev add, no drop since)"
